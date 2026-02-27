@@ -1,0 +1,8 @@
+org/owners/DTO/PetDto.class
+org/owners/Config/RabbitConfig.class
+org/owners/Repositories/OwnerRepo.class
+org/owners/Main.class
+org/owners/listener/OwnerListener.class
+org/owners/DTO/OwnerDto.class
+org/owners/Models/Owner.class
+org/owners/Service/OwnerService.class

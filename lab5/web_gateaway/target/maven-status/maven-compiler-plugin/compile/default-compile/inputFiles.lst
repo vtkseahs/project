@@ -1,0 +1,14 @@
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/config/RabbitConfig.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/dto/LoginRequest.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/Controller/OwnerController.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/dto/PetDto.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/models/Role.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/dto/RegisterRequest.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/config/SecurityConfig.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/Repository/UserRepo.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/security/UserDetailsServiceImpl.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/Controller/PetController.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/Main.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/dto/OwnerDto.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/models/User.java
+/Users/victoriakotelevskaya/IdeaProjects/vtkseahs/lab5/web_gateaway/src/main/java/org/gateway/Controller/AuthController.java

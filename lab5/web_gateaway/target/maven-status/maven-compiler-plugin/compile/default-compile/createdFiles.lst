@@ -1,0 +1,14 @@
+org/gateway/Main.class
+org/gateway/dto/OwnerDto.class
+org/gateway/Repository/UserRepo.class
+org/gateway/security/UserDetailsServiceImpl.class
+org/gateway/dto/LoginRequest.class
+org/gateway/dto/RegisterRequest.class
+org/gateway/config/SecurityConfig.class
+org/gateway/models/Role.class
+org/gateway/Controller/AuthController.class
+org/pets/controllers/OwnerController.class
+org/gateway/config/RabbitConfig.class
+org/gateway/dto/PetDto.class
+org/pets/controllers/PetController.class
+org/gateway/models/User.class
